@@ -1,0 +1,8 @@
+﻿  FileName.cpp
+C:\Users\sahsa\source\repos\lavis8_7lab\lavis8_7lab\FileName.cpp(140,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sahsa\source\repos\lavis8_7lab\lavis8_7lab\FileName.cpp(159,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sahsa\source\repos\lavis8_7lab\lavis8_7lab\FileName.cpp(185,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sahsa\source\repos\lavis8_7lab\lavis8_7lab\FileName.cpp(200,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sahsa\source\repos\lavis8_7lab\lavis8_7lab\FileName.cpp(226,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sahsa\source\repos\lavis8_7lab\lavis8_7lab\FileName.cpp(251,11): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  lavis8_7lab.vcxproj -> C:\Users\sahsa\source\repos\lavis8_7lab\x64\Debug\lavis8_7lab.exe
